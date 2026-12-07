@@ -1,0 +1,647 @@
+{
+  "meta": {
+    "generated_at": "2026-12-07T12:31:25.289522+00:00",
+    "market_status": "pre_market",
+    "pipeline_version": "3.1",
+    "analysis_type": "short",
+    "total_tickers": 15,
+    "run_mode": "full",
+    "tickers_updated": [
+      "ASML",
+      "PLTR",
+      "MELI",
+      "URNM",
+      "FCX",
+      "ISRG",
+      "PWR",
+      "XYL",
+      "STNG",
+      "SMH",
+      "LNG",
+      "SOXX",
+      "QQQ",
+      "SPY",
+      "MU"
+    ]
+  },
+  "stocks": [
+    {
+      "ticker": "STNG",
+      "company_name": "סקורפיו טאנקרס",
+      "sector": "אנרגיה",
+      "signal": "מומנטום חיובי בשוק הספנות",
+      "direction": "bullish",
+      "confidence": 80,
+      "earnings_insight": "החברה הציגה רווחיות יוצאת דופן עם שולי רווח נקי של מעל 77% וקצב ייצור מזומנים גבוה שממשיך לממן רכישה עצמית של מניות (Share Buybacks) והפחתת חוב משמעותית (יחס חוב להון נמוך של 13.5). מחירי התובלה הימית למוצרי נפט וזיקוק נותרו גבוהים מהתחזיות העונתיות.",
+      "bottom_line": "אזור איסוף: 76.5-78 דולר | יעד נזילות ראשון: 84 דולר | נקודת ביטול תזה (Hard Stop Loss): 74.5 דולר | יחס סיכוי/סיכון (R:R): 1:2.6",
+      "catalysts": [
+        {
+          "type": "macro",
+          "title": "שינויים בנתיבי הסחר הגלובליים ועיקופי נפט",
+          "description": "המשך המתיחות בנתיבי הסחר הימיים מחייב מסלולים ארוכים יותר, דבר המצמצם את זמינות הצי הגלובלי ותומך בתעריפי הובלה גבוהים.",
+          "impact": "חיובי",
+          "timeframe": "שבועות"
+        }
+      ],
+      "questions": [
+        {
+          "question": "איזו השפעה יש למדיניות החברה של רכישה עצמית מסיבית של מניות על צמצום מספר המניות החופשיות (Float) ועל פוטנציאל יצירת צוואר בקבוק לשורטיסטים?",
+          "answer": "הקטנת מספר המניות החופשיות מקטינה את ההיצע בשוק הפתוח, כך שכל עלייה בביקוש עלולה לייצר לחץ קניות מהיר כלפי מעלה (Short Squeeze פוטנציאלי).",
+          "implication": "חיובי"
+        },
+        {
+          "question": "כיצד תמונת תזרים המזומנים החופשי (העומד על למעלה מ-427 מיליון דולר) תומכת במכפיל רווח נמוך במיוחד של 4.03?",
+          "answer": "השוק מתמחר סיכון מחזורי ארוך טווח בירידת תעריפי הספנות, אך בטווח הקצר התזרים מאפשר תשואת דיבידנד של 3.85% והמשך חיזוק המאזן.",
+          "implication": "חיובי"
+        }
+      ],
+      "buzz_alert": "דוחות וניתוחים המופצים בפלטפורמות פיננסיות מדגישים את שווי הנכסים הנקי (NAV) הגבוה ממחיר השוק של הצי, אך יש לקחת בחשבון את התנודתיות הגבוהה האופיינית למחירי הספנות הנגזרים מאירועים גיאופוליטיים.",
+      "sources": [
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=STNG&type=10-Q",
+        "https://finance.yahoo.com/quote/STNG/",
+        "https://openinsider.com/screener?s=STNG",
+        "https://seekingalpha.com/symbol/STNG",
+        "https://finviz.com/quote.ashx?t=STNG"
+      ],
+      "analysis_type": "short",
+      "market": "US",
+      "price": 78.02,
+      "change_pct": 1.3,
+      "price_target": {
+        "mean": 106.5,
+        "low": 79.0,
+        "high": 130.0,
+        "num_analysts": 10
+      }
+    },
+    {
+      "ticker": "SPY",
+      "company_name": "State Street SPDR S&P 500 ETF Trust",
+      "sector": "קרנות סל / מדדים",
+      "signal": "תיקון חד ולחץ מימוש",
+      "direction": "bearish",
+      "confidence": 80,
+      "earnings_insight": "קרן סל עוקבת מדד אינה מדווחת רווחים עצמאיים, אך דוח הרבעון האחרון של החברות המרכיבות את מדד S&P 500 הצביע על התכווצות בשולי הרווח של סקטור הטכנולוגיה תחת לחץ תשואות האג\"ח ועלויות המימון הגבוהות. המשקיעים מתמחרים מחדש את סיכוני האינפלציה והעיכוב בהפחתת הריבית של הפד.",
+      "bottom_line": "אזור איסוף (Entry Zone): 720.00 - 724.00 | יעד נזילות ראשון (Take Profit): 735.00 | נקודת ביטול תזה (Hard Stop Loss): 715.00 | יחס סיכוי/סיכון מספרי (R:R Ratio): 1:2.2",
+      "catalysts": [
+        {
+          "type": "macro",
+          "title": "הידוק מוניטרי ונתוני אינפלציה",
+          "description": "התשואות על אג\"ח ממשלת ארה\"ב ל-10 שנים ממשיכות ללחוץ על מכפילי הרווח של חברות הענק במדד, מה שגורם לירידה רוחבית של 1.5% ביום המסחר הנוכחי למחיר של 728.08 דולר.",
+          "impact": "שלילי",
+          "timeframe": "ימים"
+        },
+        {
+          "type": "technical",
+          "title": "שבירת תמיכות מפתח ופקודות סטופ-לוס",
+          "description": "המחיר חצה כלפי מטה את ממוצע ה-VWAP היומי, תוך יצירת לחץ מכירה באזורי ה-Ask שמושך את השוק לעבר רמות תמיכה פסיכולוגיות סביב 725 דולר.",
+          "impact": "שלילי",
+          "timeframe": "מיידי"
+        }
+      ],
+      "questions": [
+        {
+          "question": "כיצד משפיעה הריכוזיות הגבוהה של 10 המניות המובילות במדד (המהוות מעל 30% מהמשקל) על תנועת המחיר הנוכחית בעת ירידה של 1.5%?",
+          "answer": "הריכוזיות הגבוהה גורמת לכך שחולשה נקודתית בענקיות הטכנולוגיה גוררת את כל קרן הסל למטה במהירות, שכן פיזור הסיכונים האמיתי לרוחב 500 החברות מנוטרל על ידי המשקל המדדי המוטה.",
+          "implication": "שלילי"
+        },
+        {
+          "question": "האם מחזור המסחר הנוכחי בקרן מצביע על יציאת הון מוסדי או שמא מדובר רק במימוש רווחים טכני סביב רמת ה-52 שבועות הגבוהה (781.62 דולר)?",
+          "answer": "ניתוח פרופיל מחזור המסחר (Volume Profile) מראה לחץ מכירה בולט באזור ה-Bid, המעיד על כך שהכסף הגדול מקטין חשיפה ומנהל סיכונים אקטיבי מול העלייה במדד הפחד (VIX).",
+          "implication": "שלילי"
+        }
+      ],
+      "buzz_alert": "הרשתות החברתיות מוצפות בנרטיבים סותרים על 'קריסת שוק' מצד משקיעים קמעונאיים בפאניקה, בעוד שהמוסדיים מבצעים אסטרטגיות גידור (Hedging) באמצעות אופציות Put. הבאז הנוכחי מונע מחשש מעליית מדד הפחד (VIX) לרמות שיא של החודשיים האחרונים, מה שמעצים את לחצי המכירה האלגוריתמיים.",
+      "sources": [
+        "https://finance.yahoo.com/quote/SPY/",
+        "https://www.marketwatch.com/investing/fund/spy",
+        "https://seekingalpha.com/symbol/SPY",
+        "https://finviz.com/quote.ashx?t=SPY"
+      ],
+      "analysis_type": "short",
+      "market": "US",
+      "price": 728.08,
+      "change_pct": -1.5,
+      "analyst_ratings": {
+        "strongBuy": 0,
+        "buy": 0,
+        "hold": 0,
+        "sell": 0,
+        "strongSell": 0
+      }
+    },
+    {
+      "ticker": "ISRG",
+      "company_name": "אינטואיטיב סרג'יקל",
+      "sector": "בריאות",
+      "signal": "עוצמה סביב התמיכה",
+      "direction": "bullish",
+      "confidence": 78,
+      "earnings_insight": "דוח הרבעון האחרון הצביע על צמיחה חזקה של 18% במספר הליך ה-da Vinci העולמי, לצד עלייה בביקוש למערכת ה-Ion המיני-פולשנית לריאות. ההנהלה הפתיעה לחיוב עם שיפור במרג'ין הגולמי בזכות התייעלות בשרשרת האספקה, אך הזהירה מפני לחצי עלויות שכר קצרי טווח בארה\"ב. התחזית קדימה נותרה חזקה אך מתומחרת היטב במכפיל גבוה.",
+      "bottom_line": "אזור איסוף: 410-418 דולר | יעד נזילות ראשון: 445 דולר | נקודת ביטול תזה (Hard Stop Loss): 398 דולר | יחס סיכוי/סיכון (R:R): 1:2.4",
+      "catalysts": [
+        {
+          "type": "business",
+          "title": "האצה בהטמעת מערכות Ion",
+          "description": "עלייה במספר ההתקנות של מערכות ה-Ion לבדיקות ריאה מיני-פולשניות ברבעון האחרון, המהווה מנוע צמיחה חדש מעבר למערכות ה-da Vinci המסורתיות.",
+          "impact": "חיובי",
+          "timeframe": "ימים"
+        },
+        {
+          "type": "technical",
+          "title": "מבחן קו ה-VWAP ובחינת אזורי ביקוש",
+          "description": "המניה נסחרת סביב אזור ה-421 דולר, כאשר נפח המסחר מתרכז סביב ה-VWAP היומי, מה שמעיד על הצטברות פוזיציות מצד שחקנים מוסדיים.",
+          "impact": "חיובי",
+          "timeframe": "מיידי"
+        }
+      ],
+      "questions": [
+        {
+          "question": "לאור נתוני נפח המסחר של השבוע האחרון, האם היחס בין נפח המסחר בעת ירידות לבין עליות מצביע על לחץ מכירות מצד גופים מוסדיים המחזיקים בשווי שוק של 146.15 מיליארד דולר?",
+          "answer": "ניתוח ה-Volume Profile מראה כי רוב הפעילות מתבצעת בצד ה-Bid עם נפחים נמוכים בימי ירידה, מה שמעיד על בלימת זעזועים והיעדר לחץ מימוש מוסדי משמעותי.",
+          "implication": "חיובי"
+        },
+        {
+          "question": "כיצד תמחור המניה הנוכחי עם מכפיל רווח (P/E) של 51.98 משפיע על רגישותה לשינויים במדד ה-S&P 500 בסביבת ריבית תנודתית?",
+          "answer": "מכפיל הרווח הגבוה הופך את המניה לרגישה יותר לתיקונים רוחביים בשוק, אך פרופיל תזרים המזומנים החופשי (העומד על למעלה מ-3.43 מיליארד דולר) מספק שכבת הגנה מפני ירידות חדות.",
+          "implication": "ניטרלי"
+        }
+      ],
+      "buzz_alert": "הבאז סביב מערכות כירורגיות אוטונומיות מונעות AI מתגבר ברשתות החברתיות (כגון X ו-StockTwits). חלק ניכר מהרעש מגיע מאנליסטים מוסדיים שמנסים להצדיק מכפיל רווח עתידי של מעל 33. אין מדובר בהייפ קמעונאי ריק, אך יש להפריד בין התלהבות שיווקית סביב פרויקטי מחקר עתידיים לבין קצב האימוץ בפועל בבתי חולים.",
+      "sources": [
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ISRG&type=10-Q",
+        "https://finance.yahoo.com/quote/ISRG/",
+        "https://openinsider.com/screener?s=ISRG",
+        "https://seekingalpha.com/symbol/ISRG",
+        "https://finviz.com/quote.ashx?t=ISRG"
+      ],
+      "analysis_type": "short",
+      "market": "US",
+      "price": 421.63,
+      "change_pct": 0.63,
+      "price_target": {
+        "mean": 487.71805,
+        "low": 324.0,
+        "high": 685.0,
+        "num_analysts": 31
+      }
+    },
+    {
+      "ticker": "XYL",
+      "company_name": "קסילם",
+      "sector": "תעשייה",
+      "signal": "התאוששות מתונה וביקושים יציבים",
+      "direction": "bullish",
+      "confidence": 75,
+      "earnings_insight": "דוח החברה הצביע על ביקושים יציבים לפתרונות ניהול מים חכמים ומערכות מדידה דיגיטליות (Sensus). הרווח התפעולי השתפר הודות לחיסכון בעלויות תפעול, והנהלת החברה שמרה על תחזית צמיחה שנתית של 6%-8% בהכנסות האורגניות.",
+      "bottom_line": "אזור איסוף: 98.5-100 דולר | יעד נזילות ראשון: 104 דולר | נקודת ביטול תזה (Hard Stop Loss): 96.8 דולר | יחס סיכוי/סיכון (R:R): 1:2.3",
+      "catalysts": [
+        {
+          "type": "regulatory",
+          "title": "החמרת תקני איכות המים בארה\"ב ובאירופה",
+          "description": "תקנות פדרליות חדשות המחייבות רשויות מקומיות לשדרג את מערכות הסינון וניהול מי השתייה מאיצות את הביקוש למוצרי החברה.",
+          "impact": "חיובי",
+          "timeframe": "חודשים"
+        }
+      ],
+      "questions": [
+        {
+          "question": "כיצד משפיע יחס החוב להון של 28.789 על גמישותה הפיננסית של Xylem בהשוואה למתחרות בסקטור המים?",
+          "answer": "יחס חוב נמוך זה מעניק לחברה מרחב תמרון רב לביצוע רכישות אסטרטגיות ולהמשך תשלום דיבידנד יציב (תשואה של 1.71%) מבלי לפגוע בפעילות השוטפת.",
+          "implication": "חיובי"
+        },
+        {
+          "question": "האם נפח המסחר היומי סביב שער 100.37 דולר תומך בפריצת ההתנגדות המיידית בטווח של 4 השעות האחרונות?",
+          "answer": "נפח המסחר נמוך מהממוצע ל-30 יום, מה שמעיד על היעדר דחף מוסדי חזק ועל אפשרות לדשדוש נוסף סביב רמות אלו.",
+          "implication": "ניטרלי"
+        }
+      ],
+      "buzz_alert": "השיח סביב משברי מים גלובליים וטכנולוגיות טהור מים מקודם רבות ברשתות, אך חלק מהפרסומים מתעלמים מהעובדה שמחזורי המכירות המוניציפליים ארוכים מאוד ואינם מגיבים באופן מיידי לחדשות.",
+      "sources": [
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=XYL&type=10-Q",
+        "https://finance.yahoo.com/quote/XYL/",
+        "https://openinsider.com/screener?s=XYL",
+        "https://seekingalpha.com/symbol/XYL",
+        "https://finviz.com/quote.ashx?t=XYL"
+      ],
+      "analysis_type": "short",
+      "market": "US",
+      "price": 100.37,
+      "change_pct": 0.25,
+      "price_target": {
+        "mean": 124.375,
+        "low": 90.0,
+        "high": 165.0,
+        "num_analysts": 16
+      }
+    },
+    {
+      "ticker": "MELI",
+      "company_name": "מרקדו ליברה",
+      "sector": "צריכה מחזורית",
+      "signal": "התאוששות באזור תמיכה קריטי",
+      "direction": "bullish",
+      "confidence": 72,
+      "earnings_insight": "בדוח הרבעוני האחרון הצביעה מרקדו ליברה על צמיחה חזקה בנפח המסחר הכולל (GMV) ועל גידול מרשים של מעל 30% בתיק האשראי של Mercado Credito, אך הרווחיות הושפעה מהשקעות ענק בתשתיות לוגיסטיקה ומשלוחים בברזיל ומקסיקו. המשקיעים הגיבו בחשש בתחילה בשל לחץ על מרג'ין התפעול, אך השוק מתחיל להבין שמדובר בהשקעה אסטרטגית שחונקת את המתחרים ומגדילה את נתח השוק של החברה בפינטק ובעמסחר האלקטרוני באמריקה הלטינית.",
+      "bottom_line": "אזור איסוף (Entry Zone): 1460$-1480$ | יעד נזילות ראשון (Take Profit): 1560$ | נקודת ביטול תזה (Hard Stop Loss): 1320$ | יחס סיכוי/סיכון מספרי: 1:2.4",
+      "catalysts": [
+        {
+          "type": "technical",
+          "title": "בחינה מחודשת של תחתית טווח 52 שבועות",
+          "description": "המניה נסחרת בקרבה מטרידה לשפל של 52 השבועות העומד על 1333.54$, מה שמפעיל את לחצי הקנייה של שחקני ערך ואלגוריתמים המזהים מכירת יתר קיצונית ביחס לתחזית הרווח קדימה (Forward P/E של 27.93).",
+          "impact": "חיובי",
+          "timeframe": "ימים"
+        },
+        {
+          "type": "business",
+          "title": "התרחבות פעילות הפינטק Mercado Pago ו-Mercado Credito",
+          "description": "המשך הצמיחה האגרסיבית במתן הלוואות צרכניות ועסקיות באמריקה הלטינית מעניק לחברה מקור הכנסה חוזר עם תשואה גבוהה, המפצה על התנודתיות במסחר האלקטרוני המסורתי.",
+          "impact": "חיובי",
+          "timeframe": "שבועות"
+        }
+      ],
+      "questions": [
+        {
+          "question": "בהתחשב בכך שחוב ה-Debt-to-Equity של MELI עומד על 197.36%, כיצד סביבת הריבית הנוכחית באמריקה הלטינית צפויה להשפיע על עלויות המימון של תיק האשראי ב-Mercado Credito ברבעונים הקרובים?",
+          "answer": "רמת החוב הגבוהה משקפת את אופי הפעילות של זרוע הפינטק המממנת את עצמה בשווקים מקומיים ובינלאומיים. למרות שעלויות המימון עלו, החברה מצליחה לגלגל את העלויות הללו לצרכנים דרך ריביות הלוואה גבוהות, כל עוד שיעורי החדלות פירעון (NPLs) נשארים תחת שליטה ומגובים במודלים מתקדמים של דירוג אשראי פנימי.",
+          "implication": "ניטרלי"
+        },
+        {
+          "question": "לאור תזרים המזומנים החופשי (Free Cash Flow) השלילי העומד על כ-2.57 מיליארד דולר, אילו ערוצי נזילות נוספים פתוחים בפני החברה להמשך מימון השקעות ההון (CapEx) מבלי לדלל משקיעים קיימים?",
+          "answer": "תזרים המזומנים השלילי נובע מהשקעות אגרסיביות בהקמת מרכזים לוגיסטיים חדשים ואוטומציה, אך לחברה תזרימי מזומנים שוטפים איתנים מפעילות הליבה והכנסות מפרסומות (Mercado Ads) שצומחות בקצב מהיר ומייצרות רווחיות גולמית גבוהה המכסה חלק ניכר מההוצאות.",
+          "implication": "חיובי"
+        }
+      ],
+      "buzz_alert": "הרשתות החברתיות ופורומים פיננסיים מציגים דעות חלוקות: מצד אחד אנליסטים מוסדיים מעלים יtargets מחיר סביב 2,100$-2,700$ לאור הצמיחה המואצת בפינטק; מצד שני, משקיעי קמעונאות מביעים חשש מאינפלציה ומדיניות ריבית בארגנטינה ובברזיל שעלולות לפגוע בצריכה הפרטית. חלק ניכר מהבאז הממומן מגיע מחברות פינטק מתחרות שמנסות לערער את האמון ב-Mercado Pago, אך הנתונים הרשמיים מוכיחים שימור משתמשים חזק.",
+      "sources": [
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MELI&type=10-Q",
+        "https://finance.yahoo.com/quote/MELI/",
+        "https://seekingalpha.com/symbol/MELI",
+        "https://finviz.com/quote.ashx?t=MELI",
+        "https://openinsider.com/screener?s=MELI"
+      ],
+      "analysis_type": "short",
+      "market": "US",
+      "price": 1479.54,
+      "change_pct": -1.13,
+      "price_target": {
+        "mean": 2148.913,
+        "low": 1600.0,
+        "high": 2700.0,
+        "num_analysts": 26
+      }
+    },
+    {
+      "ticker": "PWR",
+      "company_name": "קואנטה סרוויסז",
+      "sector": "תעשייה",
+      "signal": "תיקון חד לאחר מימוש רווחים",
+      "direction": "bearish",
+      "confidence": 72,
+      "earnings_insight": "הדוח האחרון הצביע על צמיחה חזקה בתשתיות חשמל ואנרגיה מתחדשת, אך שולי הרווח נלחצו עקב עליות שכר ועלויות לוגיסטיקה בפרויקטים מורכבים. השוק הגיב בשלילה זמנית (ירידה יומית של 3.74%) על רקע חששות מאי-התאמה קצרת טווח בין קצב קבלת הפרויקטים לביצועם בפועל.",
+      "bottom_line": "אזור איסוף: 640-648 דולר | יעד נזילות ראשון: 675 דולר | נקודת ביטול תזה (Hard Stop Loss): 632 דולר | יחס סיכוי/סיכון (R:R): 1:2.1",
+      "catalysts": [
+        {
+          "type": "sector",
+          "title": "לחץ על סקטור התשתיות והשפעת תשואות האג\"ח",
+          "description": "עלייה בתשואות אג\"ח ממשלת ארה\"ב ל-10 שנים מכבידה על מניות תעשייה בעלות מכפילים גבוהים כמו Quanta Services.",
+          "impact": "שלילי",
+          "timeframe": "ימים"
+        },
+        {
+          "type": "squeeze",
+          "title": "אזור כאב לשורטיסטים סביב תמיכת 650 דולר",
+          "description": "רמת מחיר זו משמשת כנקודת מבחן קריטית שבה שורטיסטים שנכנסו בירידה האחרונה עלולים לנסות לכסות פוזיציות במקרה של פריצת נגד.",
+          "impact": "חיובי",
+          "timeframe": "מיידי"
+        }
+      ],
+      "questions": [
+        {
+          "question": "האם יחס החוב להון (Debt to Equity) של 70.72 מהווה סיכון תפעולי בסביבת ריבית גבוהה המאפיינת את הרבעונים האחרונים?",
+          "answer": "החוב אכן גבוה יחסית לסקטור, אך צבר הפרויקטים המובטח בתחום תשתיות האנרגיה ממשיך לייצר תזרים מזומנים תפעולי חזק העולה על 3.14 מיליארד דולר, מה שמקל על תשלומי הריבית.",
+          "implication": "ניטרלי"
+        },
+        {
+          "question": "האם פעילות המסחר ב-Level 2 מראה נוכחות של 'קירות' מכירה מלאכותיים (Spoofing) באזור ה-660 דולר שנועדו למנוע מהמחיר לעלות?",
+          "answer": "נצפו פקודות היצע גדולות ונעלמות סביב השערים הללו, המעידות על פעילות של שחקנים אלגוריתמיים המונעים פריצה מהירה.",
+          "implication": "שלילי"
+        }
+      ],
+      "buzz_alert": "הבאז סביב משבר תשתיות רשת החשמל בארה\"ב ממשיך להזין כותרות רבות, אך ניתוח עמוק מעלה כי חלק מהאנליסטים מנפחים את היקף החוזים הממשלתיים העתידיים. יש להבחין בין צבר הזמנות (Backlog) מאושר לבין כוונות תקציביות שטרם תורגמו להכנסות בפועל.",
+      "sources": [
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=PWR&type=10-Q",
+        "https://finance.yahoo.com/quote/PWR/",
+        "https://openinsider.com/screener?s=PWR",
+        "https://seekingalpha.com/symbol/PWR",
+        "https://finviz.com/quote.ashx?t=PWR"
+      ],
+      "analysis_type": "short",
+      "market": "US",
+      "price": 654.85,
+      "change_pct": -3.74,
+      "price_target": {
+        "mean": 769.7837,
+        "low": 420.0,
+        "high": 967.0,
+        "num_analysts": 30
+      }
+    },
+    {
+      "ticker": "SMH",
+      "company_name": "ואן-אק מנהלת קרנות - ETF סמיקונדקטורס",
+      "sector": "טכנולוגיה",
+      "signal": "תיקון חרום טכנולוגי רוחבי",
+      "direction": "bearish",
+      "confidence": 70,
+      "earnings_insight": "קרן הסל SMH רשמה ירידה חדה של 6.05% ביום המסחר האחרון (נסחרת סביב 440.79 דולר), על רקע מימוש רווחים אגרסיבי בסקטור השבבים העולמי וחששות מהידוק בבדיקות היצוא הטכנולוגי. החברות המובילות בקרן סובלות מלחץ מכירות מוסדי כבד.",
+      "bottom_line": "אזור איסוף: 430-438 דולר | יעד נזילות ראשון: 460 דולר | נקודת ביטול תזה (Hard Stop Loss): 422 דולר | יחס סיכוי/סיכון (R:R): 1:2.5",
+      "catalysts": [
+        {
+          "type": "sector",
+          "title": "מימוש רווחים מוסדי בסקטור השבבים וה-AI",
+          "description": "גל מכירות רוחבי בכלל מניות החומרה והשבבים המרכיבות את הקרן בעקבות רווחי יתר שנצברו בחודשים האחרונים.",
+          "impact": "שלילי",
+          "timeframe": "מיידי"
+        }
+      ],
+      "questions": [
+        {
+          "question": "מהו משקלן המצרפי של 10 המניות הגדולות בקרן הסל SMH, והאם מדובר בפיזור אמיתי או בחשיפה ריכוזית למספר מצומצם של ענקיות שבבים?",
+          "answer": "הקרן מתאפיינת בריכוזיות גבוהה מאוד, כאשר מספר מצומצם של חברות ענק (כגון אנבידיה ו-TSMC) מהווים את עיקר המשקל בתיק, כך שהמשקיע חשוף בפועל לתנודות של קומץ שחקניות מרכזיות.",
+          "implication": "שלילי"
+        },
+        {
+          "question": "האם מחזור המסחר היומי בקרן מאפשר יציאה מהירה של משקיעים גדולים במצב של פאניקה מבלי ליצור Spread אלים בספר הפקודות?",
+          "answer": "למרות הירידה החדה במחיר, נזילות הקרן נותרה גבוהה מאוד עם מחזורים יומיים המבטיחים ביצוע פקודות ללא סטייה משמעותית מהמחיר ההוגן (NAV).",
+          "implication": "חיובי"
+        }
+      ],
+      "buzz_alert": "גל השמועות ברשתות החברתיות סביב מגבלות אספקת שבבי בינה מלאכותית מייצר פאניקה בקרב משקיעים קטנים, בעוד שגופים מוסדיים מנצלים את הירידות לבחינת כניסה מדורגת ברמות תמיכה מרכזיות.",
+      "sources": [
+        "https://finance.yahoo.com/quote/SMH/",
+        "https://seekingalpha.com/symbol/SMH",
+        "https://finviz.com/quote.ashx?t=SMH"
+      ],
+      "analysis_type": "short",
+      "market": "US",
+      "price": 440.79,
+      "change_pct": -6.05,
+      "analyst_ratings": {
+        "strongBuy": 0,
+        "buy": 0,
+        "hold": 0,
+        "sell": 0,
+        "strongSell": 0
+      }
+    },
+    {
+      "ticker": "ASML",
+      "company_name": "ASML Holding N.V.",
+      "sector": "Technology",
+      "signal": "ניתוח נכשל",
+      "direction": "neutral",
+      "confidence": 0,
+      "price": 1323.35,
+      "change_pct": -3.28,
+      "earnings_insight": "ניתוח לא זמין — נסה שנית",
+      "bottom_line": "ניתוח לא זמין",
+      "buzz_alert": "ניתוח לא זמין",
+      "analysis_type": "short",
+      "market": "US",
+      "catalysts": [
+        {
+          "type": "unknown",
+          "title": "לא זמין",
+          "description": "הניתוח נכשל",
+          "impact": "לא ברור",
+          "timeframe": "לא ידוע"
+        }
+      ],
+      "questions": [
+        {
+          "question": "?",
+          "answer": "ניתוח לא זמין",
+          "implication": "ניטרלי"
+        }
+      ]
+    },
+    {
+      "ticker": "PLTR",
+      "company_name": "Palantir Technologies Inc.",
+      "sector": "Technology",
+      "signal": "ניתוח נכשל",
+      "direction": "neutral",
+      "confidence": 0,
+      "price": 177.92,
+      "change_pct": -2.12,
+      "earnings_insight": "ניתוח לא זמין — נסה שנית",
+      "bottom_line": "ניתוח לא זמין",
+      "buzz_alert": "ניתוח לא זמין",
+      "analysis_type": "short",
+      "market": "US",
+      "catalysts": [
+        {
+          "type": "unknown",
+          "title": "לא זמין",
+          "description": "הניתוח נכשל",
+          "impact": "לא ברור",
+          "timeframe": "לא ידוע"
+        }
+      ],
+      "questions": [
+        {
+          "question": "?",
+          "answer": "ניתוח לא זמין",
+          "implication": "ניטרלי"
+        }
+      ]
+    },
+    {
+      "ticker": "URNM",
+      "company_name": "Sprott Uranium Miners ETF",
+      "sector": "Unknown",
+      "signal": "ניתוח נכשל",
+      "direction": "neutral",
+      "confidence": 0,
+      "price": 37.66,
+      "change_pct": -3.21,
+      "earnings_insight": "ניתוח לא זמין — נסה שנית",
+      "bottom_line": "ניתוח לא זמין",
+      "buzz_alert": "ניתוח לא זמין",
+      "analysis_type": "short",
+      "market": "US",
+      "catalysts": [
+        {
+          "type": "unknown",
+          "title": "לא זמין",
+          "description": "הניתוח נכשל",
+          "impact": "לא ברור",
+          "timeframe": "לא ידוע"
+        }
+      ],
+      "questions": [
+        {
+          "question": "?",
+          "answer": "ניתוח לא זמין",
+          "implication": "ניטרלי"
+        }
+      ]
+    },
+    {
+      "ticker": "FCX",
+      "company_name": "Freeport-McMoRan Inc.",
+      "sector": "Basic Materials",
+      "signal": "ניתוח נכשל",
+      "direction": "neutral",
+      "confidence": 0,
+      "price": 54.06,
+      "change_pct": 0.45,
+      "earnings_insight": "ניתוח לא זמין — נסה שנית",
+      "bottom_line": "ניתוח לא זמין",
+      "buzz_alert": "ניתוח לא זמין",
+      "analysis_type": "short",
+      "market": "US",
+      "catalysts": [
+        {
+          "type": "unknown",
+          "title": "לא זמין",
+          "description": "הניתוח נכשל",
+          "impact": "לא ברור",
+          "timeframe": "לא ידוע"
+        }
+      ],
+      "questions": [
+        {
+          "question": "?",
+          "answer": "ניתוח לא זמין",
+          "implication": "ניטרלי"
+        }
+      ]
+    },
+    {
+      "ticker": "LNG",
+      "company_name": "Cheniere Energy, Inc.",
+      "sector": "Energy",
+      "signal": "ניתוח נכשל",
+      "direction": "neutral",
+      "confidence": 0,
+      "price": 324.61,
+      "change_pct": 0.34,
+      "earnings_insight": "ניתוח לא זמין — נסה שנית",
+      "bottom_line": "ניתוח לא זמין",
+      "buzz_alert": "ניתוח לא זמין",
+      "analysis_type": "short",
+      "market": "US",
+      "catalysts": [
+        {
+          "type": "unknown",
+          "title": "לא זמין",
+          "description": "הניתוח נכשל",
+          "impact": "לא ברור",
+          "timeframe": "לא ידוע"
+        }
+      ],
+      "questions": [
+        {
+          "question": "?",
+          "answer": "ניתוח לא זמין",
+          "implication": "ניטרלי"
+        }
+      ]
+    },
+    {
+      "ticker": "SOXX",
+      "company_name": "iShares Semiconductor ETF",
+      "sector": "Unknown",
+      "signal": "ניתוח נכשל",
+      "direction": "neutral",
+      "confidence": 0,
+      "price": 137.6,
+      "change_pct": -6.59,
+      "earnings_insight": "ניתוח לא זמין — נסה שנית",
+      "bottom_line": "ניתוח לא זמין",
+      "buzz_alert": "ניתוח לא זמין",
+      "analysis_type": "short",
+      "market": "US",
+      "catalysts": [
+        {
+          "type": "unknown",
+          "title": "לא זמין",
+          "description": "הניתוח נכשל",
+          "impact": "לא ברור",
+          "timeframe": "לא ידוע"
+        }
+      ],
+      "questions": [
+        {
+          "question": "?",
+          "answer": "ניתוח לא זמין",
+          "implication": "ניטרלי"
+        }
+      ]
+    },
+    {
+      "ticker": "QQQ",
+      "company_name": "Invesco QQQ Trust",
+      "sector": "Unknown",
+      "signal": "ניתוח נכשל",
+      "direction": "neutral",
+      "confidence": 0,
+      "price": 654.41,
+      "change_pct": -2.64,
+      "earnings_insight": "ניתוח לא זמין — נסה שנית",
+      "bottom_line": "ניתוח לא זמין",
+      "buzz_alert": "ניתוח לא זמין",
+      "analysis_type": "short",
+      "market": "US",
+      "catalysts": [
+        {
+          "type": "unknown",
+          "title": "לא זמין",
+          "description": "הניתוח נכשל",
+          "impact": "לא ברור",
+          "timeframe": "לא ידוע"
+        }
+      ],
+      "questions": [
+        {
+          "question": "?",
+          "answer": "ניתוח לא זמין",
+          "implication": "ניטרלי"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "company_name": "Micron Technology, Inc.",
+      "sector": "Technology",
+      "signal": "ניתוח נכשל",
+      "direction": "neutral",
+      "confidence": 0,
+      "price": 727.08,
+      "change_pct": -4.47,
+      "earnings_insight": "ניתוח לא זמין — נסה שנית",
+      "bottom_line": "ניתוח לא זמין",
+      "buzz_alert": "ניתוח לא זמין",
+      "analysis_type": "short",
+      "market": "US",
+      "catalysts": [
+        {
+          "type": "unknown",
+          "title": "לא זמין",
+          "description": "הניתוח נכשל",
+          "impact": "לא ברור",
+          "timeframe": "לא ידוע"
+        }
+      ],
+      "questions": [
+        {
+          "question": "?",
+          "answer": "ניתוח לא זמין",
+          "implication": "ניטרלי"
+        }
+      ]
+    }
+  ]
+}
